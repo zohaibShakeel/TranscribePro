@@ -1,0 +1,34 @@
+{
+  "name": "transcribepro",
+  "version": "2.0.0",
+  "description": "A modern browser-based transcription tool inspired by OTranscribe",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server .",
+    "build": "echo 'No build step required - static files only'"
+  },
+  "keywords": [
+    "transcription",
+    "audio",
+    "video",
+    "transcribe",
+    "tool",
+    "browser",
+    "offline"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/transcribepro"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/transcribepro/issues"
+  },
+  "homepage": "https://github.com/yourusername/transcribepro#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.0.0"
+  }
+}
